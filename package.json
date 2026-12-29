@@ -1,0 +1,47 @@
+{
+  "name": "dsh-mobile-lite",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Mobile-lite boot for DeepSeek Harness Web: on mobile user agents, serve a minimal client plugin graph (core chat + dependencies only) so the first screen downloads far fewer client bundles.",
+  "license": "MIT",
+  "author": "yejianping",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rj-yejianping/dsh-mobile-lite.git"
+  },
+  "homepage": "https://github.com/rj-yejianping/dsh-mobile-lite#readme",
+  "bugs": {
+    "url": "https://github.com/rj-yejianping/dsh-mobile-lite/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "mobile",
+    "bundle",
+    "web-performance"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src/**/*.js",
+    "cordis.patch.yml",
+    "LICENSE",
+    "README.md",
+    "test/**/*.test.js"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  }
+}

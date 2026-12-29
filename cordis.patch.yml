@@ -1,0 +1,11 @@
+# dsh-mobile-lite — serve a minimal client plugin graph to mobile browsers.
+# Inserts one Host plugin row. Config can be overridden from the profile patch
+# layer (see README for the fields).
+- insert:
+    - id: mobile-lite
+      name: 'dsh-mobile-lite'
+      config:
+        # 显式屏蔽 codex-ui（重侧栏/皮肤/历史召回插件），手机端不加载；
+        # 即使被 core/keep 或其他 entry 的 inject 依赖拉入也会被排除。
+        drop:
+          - '@michengai/dsh-codex-ui'
